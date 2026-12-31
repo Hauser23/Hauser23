@@ -10,5 +10,5 @@ I design interfaces and websites that reduce friction, guide users, and turn ide
 
 ## 💻 Technologies and tools
 
-`HTML` · `CSS` · `JavaScript` · `Bootstrap Studio`
+`HTML` · `CSS` · `JavaScript` · `React`
 
